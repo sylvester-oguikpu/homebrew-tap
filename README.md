@@ -2,10 +2,18 @@
 
 ## How do I install packages?
 
-`brew install sylvester-oguikpu/tap/<package>`
+```
+brew tap sylvester-oguikpu/tap
+brew trust sylvester-oguikpu/tap
+brew install <package>
+```
 
-You can also run `brew tap sylvester-oguikpu/tap` and then install by name.
-If a formula and a cask share a name, use `brew install --cask` to select the cask.
+Recent Homebrew versions only load formulae from taps you have trusted, which is what `brew trust` does.
+
+## Formulae
+
+- [pdf-readaloud](https://github.com/sylvester-oguikpu/pdf-readaloud): read the PDF open in macOS Preview aloud,
+  from the page you're on.
 
 Or, in a `brew bundle` `Brewfile`:
 
